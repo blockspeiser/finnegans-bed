@@ -11,6 +11,7 @@
     "start": "next start",
     "lint": "next lint",
     "format": "prettier -w .",
+    "chroma": "chroma run --path ./chroma",
     "ingest": "tsx scripts/ingest-fw.ts"
   },
   "dependencies": {
