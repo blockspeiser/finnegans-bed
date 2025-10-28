@@ -1,6 +1,11 @@
 # Finnegans Bed
 
-A Next.js 16 application for searching and exploring Finnegans Wake using semantic search powered by OpenAI embeddings and ChromaDB.
+Semantic search for Finnegans Wake, the most incomprehensible book that people still care about.
+
+If you're familiar with both Finnegans Wake and semantic search, you'll know that this is a horrible idea. Most words in Finnegans Wake are not pure English; it's full of portmanteaus, foreign borrowings from hundreds of languages, and purely made-up words. Semantic search requires breaking down text into known tokens that a language model has been trained on. Finnegans Wake is full of words that likely occur in inside its pages only and no where else.
+
+It some ways this is a test more of the flexibility of the semantic search model itself. Still, in a very wakian way it can bring from many general search terms to passages of the Wake with dreamy connections.
+
 
 ## Requirements
 
@@ -27,8 +32,15 @@ A Next.js 16 application for searching and exploring Finnegans Wake using semant
    - `CHROMA_PORT` - ChromaDB port (default: `8000`)
    - `CHROMA_SSL` - Use SSL for ChromaDB (default: `false`)
 
+3. **Start Chroma & Index the text:**
+   ```bash
+   pnpm chroma
+   pnpm ingest
+   ```
+
 3. **Run the development server:**
    ```bash
+
    pnpm dev
    ```
 
@@ -57,15 +69,18 @@ A Next.js 16 application for searching and exploring Finnegans Wake using semant
 
 ## API Endpoints
 
-- `GET /api/health` - Health check
-- `GET /api/fw/query?q=<query>` - Search Finnegans Wake
-- `GET /api/fw/chapter/:book/:chapter` - Get chapter text
+- `GET /api/query?q=<query>` - Search Finnegans Wake
+- `GET /api/text/:book/:chapter` - Get chapter text
+
 
 ## Build & Deploy
 
 ```bash
 # Build for production
 pnpm build
+
+# Start chromadb
+pnpm chroma
 
 # Start production server
 pnpm start
