@@ -2,9 +2,9 @@
 
 Semantic search for Finnegans Wake, the most incomprehensible book that people still care about.
 
-If you're familiar with both Finnegans Wake and semantic search, you'll know that this is a horrible idea. Most words in Finnegans Wake are not pure English; it's full of portmanteaus, foreign borrowings from hundreds of languages, and purely made-up words. Semantic search requires breaking down text into known tokens that a language model has been trained on. Finnegans Wake is full of words that likely occur in inside its pages only and no where else.
+If you're familiar with both Finnegans Wake and semantic search, you'll know that this is a horrible idea. Most words in Finnegans Wake are not pure English; it's full of portmanteaus, foreign borrowings from hundreds of languages, and purely made-up words. Semantic search requires breaking down text into known tokens that a language model has been trained on. Finnegans Wake is full of words that likely occur inside its pages only and no where else.
 
-It some ways this is a test more of the flexibility of the semantic search model itself. Still, in a very wakian way it can bring from many general search terms to passages of the Wake with dreamy connections.
+It some ways this is a test more of the flexibility of the semantic search model itself. Still, in a very Wakian way it can take you from many general search terms to passages of the Wake with dreamy connections.
 
 
 ## Requirements
